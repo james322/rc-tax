@@ -1,0 +1,66 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "rc-tax",
+  "title": "Sales Tax Calculator",
+  "description": "Calculate sales tax using zip codes via the zip.tax API",
+  "icon": "extension-icon.png",
+  "author": "james",
+  "categories": [
+    "Finance"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "calculate-tax",
+      "title": "Calculate Sales Tax",
+      "description": "Calculate sales tax for an amount using a zip code",
+      "mode": "view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "title": "Zip.Tax API Key",
+      "description": "Your zip.tax API key from https://platform.zip.tax",
+      "type": "password",
+      "required": true,
+      "placeholder": "Enter your zip.tax API key"
+    },
+    {
+      "name": "defaultZipCode",
+      "title": "Default Zip Code",
+      "description": "Default zip code to use when calculating tax",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "e.g. 92618"
+    },
+    {
+      "name": "defaultTaxRate",
+      "title": "Default Tax Rate (%)",
+      "description": "Custom tax rate to use instead of looking up by zip code (overrides zip code lookup)",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "e.g. 7.75"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.83.0",
+    "@raycast/utils": "^1.17.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "22.5.4",
+    "@types/react": "19.0.10",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "prepublishOnly": "echo \"\\n\\nIt seems like you are trying to publish the Raycast extension to npm.\\n\\nIf you did intend to publish it to npm, remove the \\`prepublishOnly\\` script and rerun \\`npm publish\\` again.\\nIf you wanted to publish it to the Raycast Store instead, use \\`npm run publish\\` instead.\\n\\n\" && exit 1",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
