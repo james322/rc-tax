@@ -22,10 +22,17 @@ declare type Preferences = ExtensionPreferences
 declare namespace Preferences {
   /** Preferences accessible in the `calculate-tax` command */
   export type CalculateTax = ExtensionPreferences & {}
+  /** Preferences accessible in the `quick-tax` command */
+  export type QuickTax = ExtensionPreferences & {}
 }
 
 declare namespace Arguments {
   /** Arguments passed to the `calculate-tax` command */
   export type CalculateTax = {}
+  /** Arguments passed to the `quick-tax` command */
+  export type QuickTax = {
+  /** Amount */
+  "amount": string
+}
 }
 

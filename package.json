@@ -15,6 +15,23 @@
       "title": "Calculate Sales Tax",
       "description": "Calculate sales tax for an amount using a zip code",
       "mode": "view"
+    },
+    {
+      "name": "quick-tax",
+      "title": "Quick Tax",
+      "description": "Calculate sales tax using default rate or zip code",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "amount",
+          "type": "text",
+          "required": true,
+          "placeholder": "Amount"
+        }
+      ],
+      "keywords": [
+        "tax"
+      ]
     }
   ],
   "preferences": [
